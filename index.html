@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Pizza Size Price Calculator — Find the best pizza deal by comparing price per square centimeter or inch across different sizes.">
+    <title>Pizza Size Price — Best Deal Calculator</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background glow blobs -->
+    <div class="bg-blob blob-1"></div>
+    <div class="bg-blob blob-2"></div>
+    <div class="bg-blob blob-3"></div>
+
+    <header class="app-header">
+        <div class="header-content">
+            <div class="logo-group">
+                <span class="logo-icon">🍕</span>
+                <div class="logo-text">
+                    <h1>Pizza Size Price</h1>
+                    <p class="tagline">Find the best deal, every time</p>
+                </div>
+            </div>
+            <div class="header-controls">
+                <div class="control-group">
+                    <label class="control-label" for="currency-select">Currency</label>
+                    <select id="currency-select" class="glass-select">
+                        <option value="€">€ Euro</option>
+                        <option value="$">$ Dollar</option>
+                        <option value="£">£ Pound</option>
+                        <option value="¥">¥ Yen</option>
+                    </select>
+                </div>
+                <div class="control-group">
+                    <label class="control-label" for="unit-select">Units</label>
+                    <div class="toggle-switch" id="unit-toggle">
+                        <button class="toggle-btn active" data-unit="cm">cm</button>
+                        <button class="toggle-btn" data-unit="in">in</button>
+                        <div class="toggle-slider"></div>
+                    </div>
+                </div>
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark/light mode">
+                    <span class="theme-icon sun">☀️</span>
+                    <span class="theme-icon moon">🌙</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="app-main">
+        <!-- Pizza Visual Comparison -->
+        <section class="pizza-visual-section" id="pizza-visuals">
+            <h2 class="section-title">Visual Comparison</h2>
+            <div class="pizza-circles-container" id="pizza-circles">
+                <!-- Pizza circles rendered by JS -->
+            </div>
+        </section>
+
+        <!-- Pizza Cards -->
+        <section class="pizza-cards-section">
+            <div class="cards-header">
+                <h2 class="section-title">Your Pizzas</h2>
+                <button class="add-btn" id="add-pizza-btn" title="Add another pizza">
+                    <span class="add-icon">+</span>
+                    <span class="add-text">Add Pizza</span>
+                </button>
+            </div>
+            <div class="pizza-cards" id="pizza-cards">
+                <!-- Cards rendered by JS -->
+            </div>
+        </section>
+
+        <!-- Results Summary -->
+        <section class="results-section" id="results-section">
+            <div class="results-card glass-card">
+                <h2 class="section-title">Results</h2>
+                <div class="results-grid" id="results-grid">
+                    <!-- Results rendered by JS -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="app-footer">
+        <p>Made with 🍕 — Compare pizza sizes and find the best value</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
