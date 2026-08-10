@@ -26,7 +26,7 @@ If you want to run this project locally to tinker with the code:
 3. Open `index.html` in your favorite web browser to view the app locally.
 
 ## Contributing
-Contributions, issues, and feature requests are welcome! Feel free to check [the issues page] (https://github.com/Rusklass/pizza-size-price/issues) if you want to contribute.
+Contributions, issues, and feature requests are welcome! Feel free to check [the issues page](https://github.com/Rusklass/pizza-size-price/issues) if you want to contribute.
 
 ## License
 Distributed under the MIT License.
